@@ -495,7 +495,7 @@ input:focus-visible {
   .desktop-promo__content {
     width: 100%;
     min-height: 220px;
-    padding: 34px 34px 30px;
+    padding: 32px 40px 30px 34px;
     background: #62b0bb;
     color: #000000;
     display: flex;
@@ -517,9 +517,10 @@ input:focus-visible {
     color: #000000;
     text-transform: uppercase;
     letter-spacing: -0.04em;
-    font-size: clamp(1.65rem, 2vw, 2.4rem);
-    line-height: 0.95;
-    max-width: 12ch;
+    font-size: clamp(1.5rem, 1.75vw, 2.15rem);
+    line-height: 0.92;
+    max-width: 18ch;
+    width: 100%;
   }
 
   .desktop-promo h2 span {
@@ -530,8 +531,8 @@ input:focus-visible {
     margin: 18px 0 0;
     color: #000000;
     line-height: 1.45;
-    max-width: 34ch;
-    font-size: 0.95rem;
+    max-width: 42ch;
+    font-size: 0.96rem;
   }
 }
 
