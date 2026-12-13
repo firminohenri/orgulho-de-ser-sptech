@@ -21,18 +21,19 @@
             <span class="hero-line">Um mesmo orgulho.</span>
           </h1>
           <p>
-            Somos feitos de sonhos, desafios e conquistas. O que nos une é fazer parte da SPTech.
-            Escolha sua moldura e compartilhe com o mundo o orgulho de estar aqui.
+            <span class="hero-subline">Somos feitos de sonhos, desafios e conquistas.</span>
+            <span class="hero-subline">O que nos une é fazer parte da SPTech. Escolha sua moldura e compartilhe com o mundo o orgulho de estar aqui.</span>
           </p>
           <div class="hero__actions">
             <button id="heroCta" class="button hero-cta" type="button">Mostrar meu orgulho</button>
           </div>
         </div>
+        <div class="hero-tag" aria-hidden="true">#OrgulhoDeSerSPTech</div>
       </section>
 
       <section id="editor" class="editor">
         <div class="editor__panel">
-          <div class="section-label">1. Escolha o formato</div>
+          <div class="section-label">1. Onde você vai compartilhar?</div>
           <div class="frame-grid" role="tablist" aria-label="Seleção de moldura">
             <button class="frame-card is-active" data-template="story" type="button">
               <span class="frame-card__tag">STORY</span>
@@ -46,17 +47,31 @@
             </button>
           </div>
 
-          <div class="section-label">2. Envie sua foto</div>
+          <div class="section-label">2. Escolha sua foto</div>
           <label class="upload-box" for="photoInput">
             <input id="photoInput" type="file" accept="image/*" hidden />
-            <span class="upload-box__title">Clique para selecionar uma imagem</span>
-            <span class="upload-box__subtitle">Abre o seletor de imagens e aplica a moldura automaticamente.</span>
-            <span class="upload-box__cta">Selecionar imagem</span>
+            <span class="upload-box__title">Escolha sua foto</span>
+            <span class="upload-box__subtitle">Sua imagem vira uma arte pronta para postar.</span>
+            <span class="upload-box__cta">Escolher minha foto</span>
           </label>
+
+          <div class="desktop-promo" aria-hidden="true">
+            <div class="desktop-promo__content">
+              <p class="desktop-promo__eyebrow">Faça parte desse movimento</p>
+              <h2>
+                <span>O nosso orgulho</span>
+                <span>vai além da sala de aula.</span>
+              </h2>
+              <p class="desktop-promo__text">
+                Compartilhe sua história, marque seus colegas e mostre o que significa fazer parte da SPTech.
+              </p>
+              <p class="desktop-promo__hashtag">#OrgulhoDeSerSPTech</p>
+            </div>
+          </div>
         </div>
 
         <div class="preview-panel">
-          <div class="section-label">3. Pré-visualização</div>
+          <div class="section-label">3. Sua arte</div>
           <div class="canvas-shell">
             <canvas id="previewCanvas" aria-label="Pré-visualização da arte final"></canvas>
           </div>
@@ -65,13 +80,13 @@
               <span>Zoom</span>
               <input id="zoomInput" type="range" min="0.1" max="12" step="0.01" value="1" />
             </label>
-            <p class="hint">Arraste a foto no preview para reposicionar dentro da moldura.</p>
+            <p class="hint">Arraste sua foto para ajustar a posição.</p>
           </div>
           <div class="export-actions">
             <button id="downloadBtn" class="button button--primary" type="button" disabled>
-              Baixar imagem final
+              Baixar minha arte
             </button>
-            <button id="resetBtn" class="button button--ghost" type="button">Resetar ajuste</button>
+            <button id="resetBtn" class="button button--ghost" type="button">Restaurar posição</button>
           </div>
           <p class="preview-note">
             O resultado final será exportado em alta resolução, pronto para publicação.

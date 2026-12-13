@@ -39,6 +39,7 @@ const zoomInput = document.getElementById("zoomInput");
 const downloadBtn = document.getElementById("downloadBtn");
 const resetBtn = document.getElementById("resetBtn");
 const heroCta = document.getElementById("heroCta");
+const previewPanel = document.querySelector(".preview-panel");
 const frameButtons = document.querySelectorAll(".frame-card");
 
 function resizeCanvas() {
@@ -209,6 +210,7 @@ function render() {
   drawFrame(template);
 
   downloadBtn.disabled = !state.image;
+  downloadBtn.classList.toggle("is-ready", Boolean(state.image));
 }
 
 function roundRect(context, x, y, w, h, r) {
@@ -242,6 +244,11 @@ function loadImage(file) {
       state.imageUrl = null;
       fitImage();
       render();
+      if (window.matchMedia("(max-width: 640px)").matches) {
+        window.requestAnimationFrame(() => {
+          previewPanel.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      }
     };
     image.src = reader.result;
   };
