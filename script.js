@@ -259,7 +259,10 @@ function loadFrameImage(templateName) {
   const template = templates[templateName];
 
   return new Promise((resolve) => {
-    fetch(template.frameSrc, { cache: "force-cache" })
+    const frameUrl = new URL(template.frameSrc, window.location.href);
+    frameUrl.searchParams.set("v", "20261214");
+
+    fetch(frameUrl, { cache: "no-store" })
       .then((response) => response.blob())
       .then((blob) => {
         const url = URL.createObjectURL(blob);
@@ -293,7 +296,7 @@ function loadFrameImage(templateName) {
           resolve(false);
           render();
         };
-        fallback.src = template.frameSrc;
+        fallback.src = frameUrl.href;
       });
   });
 }
